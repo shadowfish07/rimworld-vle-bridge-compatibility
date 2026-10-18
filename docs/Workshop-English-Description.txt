@@ -1,0 +1,12 @@
+Vanilla Landmarks Expanded — Bridge Compatibility Patch
+
+To address the lack of ways to improve certain soft terrains and their limited support for buildings, this patch allows vanilla bridges and the Odyssey DLC's heavy bridges to be built on the following terrains:
+
+- Dry riverbank
+- Dry riverbed
+- Salt
+- Salty sand
+- Gravel beach
+- Loose pebbles
+
+Requires Odyssey DLC and Vanilla Landmarks Expanded. Load this patch after both.

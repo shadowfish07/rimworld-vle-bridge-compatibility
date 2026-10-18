@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Vanilla Landmarks Expanded - Bridge Compatibility Patch</name>
+  <author>shadowfish</author>
+  <packageId>shadowfish.vle.bridgecompatibility</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <description>Vanilla Landmarks Expanded — Bridge Compatibility Patch
+
+To address the lack of ways to improve certain soft terrains and their limited support for buildings, this patch allows vanilla bridges and the Odyssey DLC's heavy bridges to be built on the following terrains:
+
+- Dry riverbank
+- Dry riverbed
+- Salt
+- Salty sand
+- Gravel beach
+- Loose pebbles
+
+Requires Odyssey DLC and Vanilla Landmarks Expanded. Load this patch after both.
+
+Vanilla Landmarks Expanded 桥梁兼容补丁
+
+为解决部分软地缺乏改造方式、限制建筑承重的问题，本补丁允许在以下地形上建造原版桥梁和 Odyssey DLC 的重型桥梁：
+
+- 干涸河岸
+- 干涸河床
+- 盐地
+- 盐沙地
+- 砾石滩
+- 松散卵石地
+
+需要 Odyssey DLC 和 Vanilla Landmarks Expanded，加载顺序放在它们之后。</description>
+  <modDependencies>
+    <li>
+      <packageId>Ludeon.RimWorld.Odyssey</packageId>
+      <displayName>RimWorld - Odyssey</displayName>
+    </li>
+    <li>
+      <packageId>VanillaExpanded.VExplorationE</packageId>
+      <displayName>Vanilla Landmarks Expanded</displayName>
+      <downloadUrl>https://github.com/Vanilla-Expanded/VanillaLandmarksExpanded</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>VanillaExpanded.VExplorationE</li>
+  </loadAfter>
+</ModMetaData>

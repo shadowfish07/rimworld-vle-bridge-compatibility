@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Existing per-def lists only: missing or changed definitions are skipped.
+       Preserve every existing affordance; do not grant Heavy directly. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[(defName="VEE_DryRiverBank" or defName="VEE_DryRiverBed" or defName="VEE_Salt" or defName="VEE_SaltySand" or defName="VEE_GravelBeach" or defName="VEE_PebbleDunes")]/affordances[not(li="Bridgeable")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[(defName="VEE_DryRiverBank" or defName="VEE_DryRiverBed" or defName="VEE_Salt" or defName="VEE_SaltySand" or defName="VEE_GravelBeach" or defName="VEE_PebbleDunes")]/affordances[not(li="Bridgeable")]</xpath>
+      <value>
+        <li>Bridgeable</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

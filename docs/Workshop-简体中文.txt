@@ -1,0 +1,12 @@
+Vanilla Landmarks Expanded 桥梁兼容补丁
+
+为解决部分软地缺乏改造方式、限制建筑承重的问题，本补丁允许在以下地形上建造原版桥梁和 Odyssey DLC 的重型桥梁：
+
+- 干涸河岸
+- 干涸河床
+- 盐地
+- 盐沙地
+- 砾石滩
+- 松散卵石地
+
+需要 Odyssey DLC 和 Vanilla Landmarks Expanded，加载顺序放在它们之后。

@@ -1,0 +1,25 @@
+Vanilla Landmarks Expanded - Bridge Compatibility Patch
+Version 1.0.0 | RimWorld 1.7
+
+安装
+1. 解压 ZIP，将 VanillaLandmarksExpandedBridgeCompatibilityPatch 文件夹复制到 RimWorld/Mods/。
+2. 在模组列表启用本补丁，加载顺序放在 Odyssey 和 Vanilla Landmarks Expanded 之后。
+3. 如安装过旧测试包（dot.vle.nativebridgecompatibility），请先停用并移除旧补丁目录，再启用新版（shadowfish.vle.bridgecompatibility）；不要同时启用。保留 Odyssey 和 Vanilla Landmarks Expanded。更换 packageId 后，旧存档可能提示模组列表变化，请先备份存档。
+
+工坊发布准备
+- 使用上述模组文件夹作为上传内容；不要上传整个 ZIP，也不要将本说明或外层简介复制到模组文件夹中。
+- About/Preview.png 已包含定稿封面；外层的两份简介可复制到对应语言的工坊介绍。
+- 包内没有 PublishedFileId.txt。首次发布后，由游戏/Steam 创建对应工坊条目 ID。
+- 本包没有执行 Steam 发布；实际上传仍需在你的 Steam 账户中完成。
+
+验证范围
+已完成 XML、依赖、打包结构与离线回归检查。未在 RimWorld 内进行施工、读档或模组组合实测；这些检查不等于游戏内测试通过。正式使用前请备份存档。
+
+Installation
+Extract the ZIP and copy VanillaLandmarksExpandedBridgeCompatibilityPatch into RimWorld/Mods/. Enable the patch after Odyssey and Vanilla Landmarks Expanded. Disable and remove the old test patch (dot.vle.nativebridgecompatibility) before enabling the new patch (shadowfish.vle.bridgecompatibility). Do not enable both. Existing saves may report a changed mod list; back up saves first.
+
+Workshop preparation
+Upload the extracted mod folder, not the ZIP or the outer description files. The cover is already at About/Preview.png. Copy the two external description files into the appropriate Workshop language fields. No PublishedFileId.txt is included, and no Steam publication has been performed.
+
+Validation
+XML, metadata, packaging and offline regression checks have been performed. In-game construction, save/load and interactions with other installed mods have not been tested. Back up saves before use.
